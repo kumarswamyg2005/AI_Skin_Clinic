@@ -1,0 +1,49 @@
+# Core ML
+torch>=2.1.0
+torchvision>=0.16.0
+timm>=0.9.12
+onnx>=1.15.0
+onnxruntime>=1.16.3
+numpy>=1.24.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+pandas>=2.0.0
+
+# Grad-CAM
+grad-cam>=1.4.8
+
+# API Backend
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+pydantic>=2.4.0
+aiofiles>=23.2.1
+
+# LLM Advisory
+openai>=1.3.0
+
+# PDF Generation
+reportlab>=4.0.7
+qrcode[pil]>=7.4.2
+
+# Streamlit Web App
+streamlit>=1.28.0
+streamlit-image-comparison>=0.0.4
+
+# Image Quality
+imutils>=0.5.4
+
+# Utilities
+python-dotenv>=1.0.0
+httpx>=0.25.0
+Jinja2>=3.1.2
+
+# Jupyter
+notebook>=7.0.0
+ipykernel>=6.26.0
+ipywidgets>=8.1.0
+tqdm>=4.66.0

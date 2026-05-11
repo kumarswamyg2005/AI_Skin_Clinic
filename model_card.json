@@ -1,0 +1,47 @@
+{
+  "model_name": "skin_classifier",
+  "backbone": "efficientnet_b4",
+  "num_classes": 7,
+  "classes": [
+    "Melanoma",
+    "Melanocytic Nevus",
+    "Basal Cell Carcinoma",
+    "Actinic Keratosis",
+    "Benign Keratosis",
+    "Dermatofibroma",
+    "Vascular Lesion"
+  ],
+  "dataset": "HAM10000 (10,015 dermatoscopy images)",
+  "input_size": [
+    224,
+    224
+  ],
+  "best_val_f1_macro": 0.614,
+  "per_class_auc": {
+    "Melanoma": 0.9424,
+    "Melanocytic Nevus": 0.9537,
+    "Basal Cell Carcinoma": 0.9547,
+    "Actinic Keratosis": 0.913,
+    "Benign Keratosis": 0.9519,
+    "Dermatofibroma": 0.9739,
+    "Vascular Lesion": 0.963
+  },
+  "training": {
+    "epochs_ran": 30,
+    "batch_size": 32,
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR",
+    "class_imbalance_handling": "WeightedRandomSampler + weighted CrossEntropyLoss"
+  },
+  "known_limitations": [
+    "Best performance on dermatoscopy images; smartphone photos may reduce accuracy",
+    "Trained primarily on Fitzpatrick skin types I-IV",
+    "Does not account for body location or patient history",
+    "Not validated on paediatric patients"
+  ],
+  "ethical_notes": [
+    "For use as decision support only \u2014 not a replacement for clinical diagnosis",
+    "Results must be interpreted by a trained health worker",
+    "No patient data is stored by this application"
+  ]
+}

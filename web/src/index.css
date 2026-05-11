@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-gray-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-6;
+  }
+  .btn-primary {
+    @apply bg-brand-500 hover:bg-brand-600 text-white font-semibold px-6 py-3 rounded-xl
+           transition-all duration-200 flex items-center gap-2 disabled:opacity-50
+           disabled:cursor-not-allowed active:scale-95;
+  }
+  .btn-outline {
+    @apply border-2 border-brand-500 text-brand-500 hover:bg-brand-50 font-semibold
+           px-6 py-3 rounded-xl transition-all duration-200 flex items-center gap-2
+           active:scale-95;
+  }
+  .badge-green  { @apply inline-flex items-center gap-1.5 bg-green-100 text-green-800
+                         font-bold px-4 py-2 rounded-full text-sm; }
+  .badge-yellow { @apply inline-flex items-center gap-1.5 bg-amber-100 text-amber-800
+                         font-bold px-4 py-2 rounded-full text-sm; }
+  .badge-red    { @apply inline-flex items-center gap-1.5 bg-red-100 text-red-800
+                         font-bold px-4 py-2 rounded-full text-sm; }
+}
+
+/* Dropzone active state */
+.dropzone-active {
+  @apply border-brand-500 bg-brand-50;
+}
+
+/* Smooth confidence bar fill */
+.conf-fill {
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
