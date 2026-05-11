@@ -65,15 +65,24 @@ AI_Skin_Clinic/
 pip install -r requirements.txt
 ```
 
-### 2 — Train the model
+### 2 — Download the trained model
 
-Download HAM10000 from Kaggle, place in `data/HAM10000/`, then open and run:
+The pre-trained ONNX model is hosted on Google Drive (too large for GitHub):
+
+**[Download skin_classifier.onnx (67 MB)](https://drive.google.com/file/d/1p47OWp2EmvsZr9uhudkDFUhDPC6NTxYR/view?usp=sharing)**
+
+Place it at:
+
+```text
+assets/models/skin_classifier.onnx
+flutter_app/assets/models/skin_classifier.onnx   ← for mobile app
+```
+
+Or train from scratch — download HAM10000 from Kaggle and run:
 
 ```bash
 jupyter notebook notebooks/train.ipynb
 ```
-
-This produces `assets/models/skin_classifier.onnx`.
 
 ### 3 — Configure environment
 
